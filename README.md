@@ -1,5 +1,7 @@
 # context-slim
 
+**中文** | [English](./README.en.md)
+
 定期审计、瘦身并去重 **Antigravity**（`~/.gemini`）、**Claude Code**（`~/.claude`）与 **Codex CLI**（`~/.codex`、`~/.agents`）及当前工作区的规则、Skills、Commands 与自定义 Agent。
 
 零外部依赖（纯 Node.js ESM），可作为 Agent Skill 直接安装调用，也可作为独立 CLI 脚本运行。
@@ -146,7 +148,8 @@ context-slim/
 │   └── merge-skills.mjs      # 跨工具 Skill 目录 SSOT 合并与软链接去重
 ├── .gitignore
 ├── LICENSE
-└── README.md
+├── README.md
+└── README.en.md
 ```
 
 ## 设计理念
